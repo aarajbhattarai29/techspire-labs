@@ -1,0 +1,14 @@
+transaction_id,customer_id,product,province,quantity,unit_price,transaction_date,payment_method
+T001,C101,Laptop,Western Cape,1,12000,2026-01-05,Card
+T002,C102,Mouse,Gauteng,2,350,2026-01-05,Cash
+T003,C103,Keyboard,,1,800,2026-01-06,Card
+T004,C104,Monitor,Western Cape,2,4500,2026-01-07,Card
+T005,C105,Laptop,Gauteng,-1,12000,2026-01-08,EFT
+T006,C106,Mouse,KwaZulu-Natal,3,350,2026-01-08,Card
+T007,C107,Keyboard,gauteng,2,800,2026-01-09,Cash
+T008,C108,Monitor,Western Cape,1,4500,2026-01-10,EFT
+T009,C109,Laptop,Eastern Cape,1,12000,2026-01-11,Card
+T010,C110,Mouse,Gauteng,4,350,2026-01-11,Cash
+T011,C111,Keyboard,Western Cape,2,800,2026-01-12,Card
+T012,C112,Monitor,Gauteng,1,4500,2026-01-13,EFT
+T004,C104,Monitor,Western Cape,2,4500,2026-01-07,Card

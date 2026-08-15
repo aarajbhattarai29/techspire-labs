@@ -1,0 +1,12 @@
+python src/pipeline.pytransaction_id,customer_id,product,province,quantity,unit_price,transaction_date,payment_method,total_sales
+T001,C101,Laptop,Western Cape,1,12000,2026-01-05,Card,12000
+T002,C102,Mouse,Gauteng,2,350,2026-01-05,Cash,700
+T003,C103,Keyboard,Unknown,1,800,2026-01-06,Card,800
+T004,C104,Monitor,Western Cape,2,4500,2026-01-07,Card,9000
+T006,C106,Mouse,Kwazulu-Natal,3,350,2026-01-08,Card,1050
+T007,C107,Keyboard,Gauteng,2,800,2026-01-09,Cash,1600
+T008,C108,Monitor,Western Cape,1,4500,2026-01-10,EFT,4500
+T009,C109,Laptop,Eastern Cape,1,12000,2026-01-11,Card,12000
+T010,C110,Mouse,Gauteng,4,350,2026-01-11,Cash,1400
+T011,C111,Keyboard,Western Cape,2,800,2026-01-12,Card,1600
+T012,C112,Monitor,Gauteng,1,4500,2026-01-13,EFT,4500

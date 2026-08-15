@@ -1,0 +1,29 @@
+name: Clean Notebooks
+
+on:
+  pull_request:
+    paths:
+      - '**/*.ipynb'
+
+jobs:
+  sanitize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.x'
+      - name: Run notebook sanitizer
+        run: |
+          python3 scripts/clean_notebooks.py .
+      - name: Check for uncommitted changes
+        run: |
+          if ! git diff --quiet; then
+            echo "Notebook sanitation required. Please run: python3 scripts/clean_notebooks.py . && commit changes."
+            echo "Files needing sanitation:" 
+            git status --porcelain | awk '$1 ~ /M|A|??/ {print $2}'
+            exit 1
+          fi
+
+
