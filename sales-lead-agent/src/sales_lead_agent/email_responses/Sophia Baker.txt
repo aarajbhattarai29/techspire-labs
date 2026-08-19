@@ -1,0 +1,15 @@
+Subject: Next Steps for Entry-Level Developer Role Position
+
+Dear Sophia,
+
+I hope this email finds you well. I am writing to follow up on your application to the Entry-Level Developer position at CrewAI. We appreciate the time and effort you took to share your bio with us, highlighting your recent interest in learning React and building personal projects.
+
+Your enthusiasm for AI-powered web applications resonates with our company's mission, and we are grateful for your willingness to learn from our experienced developers. However, after careful consideration, I regret to inform you that we will not be moving forward with your application at this time.
+
+Please know that this decision is in no way a reflection on your skills or potential as a developer. Our team is excited about the opportunity to find a strong fit for this role, and unfortunately, it is not you at this time.
+
+We appreciate the interest you have shown in our company and would like to thank you again for considering CrewAI as a potential employer. We wish you continued success on your path to becoming an accomplished developer and hope that our paths will cross again in the future.
+
+Best regards,
+Sarah
+HR Coordinator, CrewAI

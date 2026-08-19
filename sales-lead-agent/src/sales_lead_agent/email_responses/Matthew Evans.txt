@@ -1,0 +1,16 @@
+Subject: Update on Your Application for Full-Stack Developer Role
+
+Dear Matthew,
+
+I hope this email finds you well. I wanted to personally reach out and express my gratitude for taking the time to apply for the full-stack developer role at CrewAI. We were thoroughly impressed by your extensive experience in AI-driven front-end applications, particularly your work with the Vercel AI SDK and our own crewAI platform.
+
+After careful consideration, I regret to inform you that we have decided to pursue other candidates whose backgrounds and skills are more closely aligned with the specific needs of our team at this time. Please know that this decision is in no way a reflection on your qualifications or potential as a talented developer.
+
+I want to emphasize how much we appreciated the time you invested in applying for this role, and we're grateful for the opportunity to have had you consider joining our crew. Your passion for creating user-friendly, high-performance web applications aligns closely with our company values, and we have no doubt that you will excel in your future endeavors.
+
+Thank you again for your interest in CowAI. We wish you all the best in your job search and hope that our paths will cross again in the future.
+
+Best regards,
+
+Sarah
+HR Coordinator

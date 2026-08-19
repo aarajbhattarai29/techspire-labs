@@ -1,0 +1,17 @@
+Subject: Next Steps in Our Hiring Process
+
+Dear Jessica Brown,
+
+I hope this email finds you well. I am writing to inform you that after careful consideration, we have decided to move forward with your application for the [Job Title] position at CrewAI.
+
+We were impressed by your strong foundation in React and Next.js, as well as your recent internship experience working on a responsive web application. Your motivation to continue building your skills and gaining more experience in AI technologies aligns perfectly with our company's goals and values.
+
+We would love the opportunity to discuss your qualifications further and learn more about your experiences. As part of our hiring process, we would like to schedule a Zoom call to explore how you can contribute to our team. Would you be available to join us for a 30-minute call within the next few days? Let me know your availability, and I will do my best to accommodate it.
+
+In the meantime, please feel free to reach out if you have any questions or concerns. We appreciate the time and effort you took to apply for this position, and we look forward to speaking with you soon.
+
+Best regards,
+
+Sarah
+HR Coordinator
+CrewAI

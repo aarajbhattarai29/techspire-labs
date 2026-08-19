@@ -1,0 +1,19 @@
+Subject:Update on Your Job Application - Next Steps
+
+Dear Kate Adams,
+
+I hope this email finds you well. I wanted to personally reach out to you regarding the status of your job application for the [Job Title] role at CrewAI. We appreciate the time and effort you took to apply for this position, and we're grateful for your interest in joining our team.
+
+After careful consideration, I regret to inform you that we will not be moving forward with your application at this time. Please know that this decision is not a reflection on your skills or experience, but rather a result of our current pipeline and the competitiveness of the market.
+
+I want to thank you for sharing your bio with us, which gave us a great insight into your passion for AI and front-end development. Your background in using the Vercel AI SDK and CrewAI aligns well with our company's mission, and we appreciate the experience you gained from contributing to projects that leverage AI for user interaction and personalization.
+
+Please be assured that we'll keep your application on file and consider you for future opportunities should they become available. We're always excited to explore new talent, and I encourage you to stay connected with us through our website or social media channels.
+
+Once again, thank you for your interest in CrewAI, and we wish you the best of luck in your job search endeavors.
+
+Best regards,
+
+Sarah
+HR Coordinator
+CrewAI

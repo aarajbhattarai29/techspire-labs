@@ -1,0 +1,19 @@
+Subject: Update on Your Application and Next Steps
+
+Dear Daniel,
+
+I hope this email finds you well. I am writing to express my gratitude for taking the time to apply for the [Job Title] role at CrewAI. We appreciate the effort you put into sharing your bio and highlighting your experience as a front-end developer.
+
+After careful consideration, we are pleased to inform you that we would like to move forward with your application and pursue your candidacy further. Your background in React and experience with AI-driven features make us confident that you would be a great fit for our team.
+
+As part of our next steps, we would love to schedule a Zoom call to discuss the role in more detail and answer any questions you may have. We are looking to set up the call within the next few days, and I was wondering if you would be available for a 30-minute conversation between [Proposed Date] and [Proposed Time]. If none of these times work for you, please let us know, and we will do our best to accommodate your schedule.
+
+Please reply to this email with your availability, and we will send over a formal Zoom meeting invite. We are excited about the possibility of having you join our team and contributing your skills and experience to our projects.
+
+Once again, thank you for your interest in CrewAI, and I look forward to hearing back from you soon.
+
+Best regards,
+
+Sarah
+HR Coordinator
+CrewAI
