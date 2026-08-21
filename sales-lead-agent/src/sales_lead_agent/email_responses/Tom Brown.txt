@@ -1,0 +1,19 @@
+Subject: Next Steps in Our Hiring Process for [Job Title]
+
+Dear Tom,
+
+I hope this email finds you well. I wanted to personally reach out to you regarding your application for the [Job Title] position at CrewAI. We appreciate the time and effort you took to share your qualifications, experience, and passion with us.
+
+After careful consideration of all candidates' applications, we regret to inform you that we will not be moving forward with your application at this time. Please know that this decision is in no way a reflection on your skills or potential as a candidate; however, we have decided to pursue other candidates whose backgrounds and experiences better fit the specific requirements of our team.
+
+We want to thank you again for considering CrewAI as a potential employer. We are grateful for your interest in joining our company and value the insights you brought to our hiring process. Your mid-level development expertise, experience with React and Next.js, and focus on performance optimization and SEO are truly impressive, and we have no doubt that you will find an ideal opportunity that aligns with your strengths.
+
+Thank you once more for taking the time to apply for this role. We wish you the very best in your ongoing job search, and we are confident that you will achieve great success in your future endeavors.
+
+Please feel free to reach out if you have any questions or would like feedback regarding your application.
+
+Best regards,
+
+Sarah
+HR Coordinator
+CrewAI

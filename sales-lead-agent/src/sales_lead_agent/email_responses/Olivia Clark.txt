@@ -1,0 +1,17 @@
+Subject: Update on Our Web Development Role at CrewAI
+
+Dear Olivia Clark,
+
+Thank you for taking the time to apply for the Web Developer position at CrewAI. We appreciate the interest you've shown in our company and the effort you've put into showcasing your skills through your bio.
+
+After careful review, we regret to inform you that we will not be moving forward with your application at this time. Although your passion for web development and problem-solving skills are truly impressive, we have decided to pursue other candidates whose experience more closely aligns with the requirements of the role.
+
+Please know that this decision is in no way a reflection on your abilities or potential as a web developer. Your personal projects using React demonstrate a strong understanding of the field, and we admire your enthusiasm for learning and growing in this area.
+
+We want to thank you again for considering CrewAI as a potential fit for your career goals. We appreciate the time and effort you invested in applying for this role, and we wish you all the best in your ongoing pursuit of web development opportunities.
+
+Best regards,
+
+Sarah
+HR Coordinator
+CrewAI

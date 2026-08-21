@@ -1,0 +1,19 @@
+Subject: Next Steps in Our Application Process for [Job Title]
+
+Dear Linda Smith,
+
+I hope this email finds you well. I am writing to follow up on your application to the [Job Title] position at CrewAI that we received [Number of Days/Weeks] ago. Our team was thoroughly impressed by your extensive experience in front-end technologies, particularly in React and Next.js, as highlighted in your bio.
+
+We appreciate the time and effort you took to share your skills and accomplishments with us. Your focus on AI integrations using the Vercel AI SDK and CrewAI aligns perfectly with our company's mission to enhance user experiences in web applications. We were particularly drawn to your ability to create seamless, user-friendly interfaces and optimize performance.
+
+After careful consideration of all the candidates who applied for this role, I regret to inform you that we will not be pursuing you further at this time. Please know that this decision is far from a reflection on your qualifications or potential as a professional. Our team is actually proceeding with other strong candidates whose skills and experiences better align with our current needs.
+
+We want to take a moment to express our gratitude for your interest in joining CrewAI. Your passion for AI integrations and commitment to delivering excellent user experiences are truly admirable, and we have no doubt that you will find a suitable opportunity that aligns with your goals and aspirations.
+
+Thank you again for considering CrewAI as a potential employer, Linda. We wish you all the best in your job search and hope that our paths will cross again in the future.
+
+Best regards,
+
+Sarah
+HR Coordinator
+CrewAI

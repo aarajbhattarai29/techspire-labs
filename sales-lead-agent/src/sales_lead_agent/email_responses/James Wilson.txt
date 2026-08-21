@@ -1,0 +1,20 @@
+Subject: Update on Your Application for [Job Title]
+
+Dear James Wilson,
+
+I hope this email finds you well. I am writing to provide you with an update on the status of your application for the [Job Title] role at CrewAI. We appreciate the time and effort you took to share your resume and tell us about your experiences as an intermediate developer, particularly in working with React.
+
+Your bio is truly impressive, and we are excited to learn more about your experiences with AI-driven projects, including your recent experiments with Next.js and the Vercel AI SDK. Your enthusiasm for learning new technologies and applying them to solve real-world problems aligns perfectly with our company's mission, making you an even greater candidate.
+
+However, after careful consideration of all applicants, we regret to inform you that we will not be moving forward with your application at this time. Please know that this decision is in no way a reflection on your skills or potential as a developer.
+
+We would like to take this opportunity to express our gratitude for taking the time to apply for this position. Your interest in joining CrewAI and contributing to AI-driven endeavors is genuine, and we appreciate the enthusiasm you brought to your application.
+
+As it happens, we are now seeking candidates who will excel in our current project pipeline and drive growth for our company's innovative solutions. We wish you the very best of luck in your job search and hope that our paths will cross again soon.
+
+Thank you once more for considering CrewAI as a potential employer.
+
+Best regards,
+
+Sarah
+HR Coordinator
